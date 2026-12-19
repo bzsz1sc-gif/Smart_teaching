@@ -1,0 +1,14 @@
+Executed on macOS, 2026-12-08
+
+make all: console and web server compiled with -Wall -Wextra, no warnings.
+make test: ALL TESTS PASSED (original A regression suite).
+sh tests/run_grade_tests.sh: D TESTS PASSED, 305 business operations,
+including >=200 stored grades, role/class/enrollment checks, invalid numbers,
+zero/missing values, weighted totals, evaluation upsert, attendance boundaries,
+duplicate check-in, attendance statistics, sorting and persistence.
+D tests compile with -Werror and run in a temporary data copy.
+Frontend inline JavaScript: parsed by Node new Function, syntax PASS.
+
+Limits: no Windows runtime test; no browser end-to-end visual test.
+Original A/B/C request authentication was retained. D endpoint independently
+verifies actor password on every request. HTTP transport remains local/demo use.
